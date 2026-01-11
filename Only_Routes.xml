@@ -1,0 +1,154 @@
+    </person>
+    <person id="p_1" type="person" depart="0.00">
+        <ride from="157013473#1" to="25663302" lines="ANY"/>
+        <ride to="22634489#0" lines="ANY"/>
+        <stop edge="22634489#0" endPos="31.10" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_2" type="person" depart="0.00">
+        <ride from="4322378#0" to="39020690#1" lines="ANY"/>
+        <ride to="38966223" lines="ANY"/>
+        <stop edge="38966223" endPos="35.20" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_3" type="person" depart="0.00">
+        <ride from="-106678897" to="42878548#1" lines="ANY"/>
+        <ride to="22887922#2" lines="ANY"/>
+        <stop edge="22887922#2" endPos="25.79" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_4" type="person" depart="0.00">
+        <ride from="37282864#0" to="3894322#0" lines="ANY"/>
+        <ride to="38966223" lines="ANY"/>
+        <stop busStop="bs_10_b" until="3600.00" actType="waiting"/>
+    </person>
+    <person id="p_5" type="person" depart="0.00">
+        <ride from="-4315886" to="3730328" lines="ANY"/>
+        <ride to="159956816" lines="ANY"/>
+        <stop edge="159956816" endPos="22.44" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_6" type="person" depart="0.00">
+        <ride from="25662811#1" to="-3730328" lines="ANY"/>
+        <ride to="202761561" lines="ANY"/>
+        <stop edge="202761561" endPos="86.73" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_7" type="person" depart="0.00">
+        <ride from="-961992075#1" to="-22887922#2" lines="ANY"/>
+        <ride to="4002732#1" lines="ANY"/>
+        <stop edge="4002732#1" endPos="18.16" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_8" type="person" depart="0.00">
+        <ride from="-3552302#3" to="-712126725" lines="ANY"/>
+        <ride to="191322143#1" lines="ANY"/>
+        <stop edge="191322143#1" endPos="30.45" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_9" type="person" depart="0.00">
+        <ride from="-159956816" to="-712126725" lines="ANY"/>
+        <ride to="191322143#1" lines="ANY"/>
+        <stop edge="191322143#1" endPos="19.26" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_10" type="person" depart="0.00">
+        <ride from="4315919#1" to="39020684#1" lines="ANY"/>
+        <ride to="25663277#1" lines="ANY"/>
+        <stop edge="25663277#1" endPos="55.28" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_11" type="person" depart="0.00">
+        <ride from="-4315924" to="-193802639#1" lines="ANY"/>
+        <ride to="3552330#0" lines="ANY"/>
+        <stop edge="3552330#0" endPos="118.13" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_12" type="person" depart="0.00">
+        <ride from="-4608634#1" to="-728225665" lines="ANY"/>
+        <ride to="-193802635#0" lines="ANY"/>
+        <stop edge="-193802635#0" endPos="38.94" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_13" type="person" depart="0.00">
+        <ride from="-22634489#2" to="22888053#2" lines="ANY"/>
+        <ride to="4315794#0" lines="ANY"/>
+        <stop edge="4315794#0" endPos="55.24" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_14" type="person" depart="0.00">
+        <ride from="37283065" to="-39020691#0" lines="ANY"/>
+        <ride to="-173587172#2" lines="ANY"/>
+        <stop edge="-173587172#2" endPos="41.15" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_15" type="person" depart="0.00">
+        <ride from="-22634489#2" to="3552330#0" lines="ANY"/>
+        <ride to="-4315918" lines="ANY"/>
+        <stop edge="-4315918" endPos="80.71" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_16" type="person" depart="0.00">
+        <ride from="202761590" to="484592976" lines="ANY"/>
+        <ride to="250047662#1" lines="ANY"/>
+        <stop edge="250047662#1" endPos="41.93" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_17" type="person" depart="0.00">
+        <ride from="-3552302#3" to="4002732#1" lines="ANY"/>
+        <ride to="-13064527#0" lines="ANY"/>
+        <stop edge="-13064527#0" endPos="30.85" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_18" type="person" depart="0.00">
+        <ride from="203026158#0" to="25663277#1" lines="ANY"/>
+        <ride to="-37354496#0" lines="ANY"/>
+        <stop edge="-37354496#0" endPos="30.85" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_19" type="person" depart="0.00">
+        <ride from="-3552302#1" to="-712126725" lines="ANY"/>
+        <ride to="191322143#1" lines="ANY"/>
+        <stop edge="191322143#1" endPos="19.26" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_20" type="person" depart="0.00">
+        <ride from="-3552302#3" to="-33129914" lines="ANY"/>
+        <ride to="4322410#1" lines="ANY"/>
+        <stop edge="4322410#1" endPos="23.15" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_21" type="person" depart="0.00">
+        <ride from="4316745" to="-22887922#2" lines="ANY"/>
+        <ride to="177586093" lines="ANY"/>
+        <stop edge="177586093" endPos="43.32" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_22" type="person" depart="0.00">
+        <ride from="-22634486#0" to="484592976" lines="ANY"/>
+        <ride to="36990479#1" lines="ANY"/>
+        <stop edge="36990479#1" endPos="43.32" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_23" type="person" depart="0.00">
+        <ride from="280997083#1" to="37372355" lines="ANY"/>
+        <ride to="729158627#1" lines="ANY"/>
+        <stop edge="729158627#1" endPos="26.06" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_24" type="person" depart="0.00">
+        <ride from="-4308343#2" to="3552302#3" lines="ANY"/>
+        <ride to="36990479#1" lines="ANY"/>
+        <stop edge="36990479#1" endPos="20.34" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_25" type="person" depart="0.00">
+        <ride from="-3730325" to="22887922#0" lines="ANY"/>
+        <ride to="37031480#0" lines="ANY"/>
+        <stop edge="37031480#0" endPos="46.22" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_26" type="person" depart="0.00">
+        <ride from="154857354" to="484592976" lines="ANY"/>
+        <ride to="159956816" lines="ANY"/>
+        <stop edge="159956816" endPos="28.04" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_27" type="person" depart="0.00">
+        <ride from="99181712" to="42878548#1" lines="ANY"/>
+        <ride to="22887922#2" lines="ANY"/>
+        <stop edge="22887922#2" endPos="26.96" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_28" type="person" depart="0.00">
+        <stop busStop="bs_27_g" duration="0"/>
+        <ride to="203026158#0" lines="ANY"/>
+        <ride to="25663302" lines="ANY"/>
+        <stop edge="25663302" endPos="38.89" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_29" type="person" depart="0.00">
+        <stop busStop="bs_27_g" duration="0"/>
+        <ride to="203026158#0" lines="ANY"/>
+        <ride to="39020684#1" lines="ANY"/>
+        <stop edge="39020684#1" endPos="56.66" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
+    <person id="p_30" type="person" depart="0.00">
+        <stop edge="3552302#1" endPos="27.83" duration="20.00" actType="waiting"/>
+        <ride to="159956816" lines="ANY"/>
+        <ride to="4067417#0" lines="ANY"/>
+        <stop edge="4067417#0" endPos="32.51" until="3600.00" actType="waiting" friendlyPos="1"/>
+    </person>
